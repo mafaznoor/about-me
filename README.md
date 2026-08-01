@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Mafaz Noor
 
-🎓 Computer Science Student at University of Haripur  
+🎓 Software Engineering Student at University of Haripur  
 📚 Currently in 4th Semester  
 🎨 Learning Figma for Mobile App UI/UX Design  
 📱 Aspiring Mobile App Developer  
@@ -14,10 +14,11 @@
 - Wireframing & Prototyping
 - Flutter (Beginner)
 
-## Goals
-- Build modern mobile applications
+##  Goals
+- Build real-world software projects
 - Improve UI/UX design skills
-- Create real-world projects
-- Become a professional app developer
+- Create impactful digital products
+- Contribute to open-source projects
+- Become a skilled Software Engineer
 
 Thanks for visiting my profile ⭐
